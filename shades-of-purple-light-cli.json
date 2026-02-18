@@ -1,0 +1,24 @@
+{
+  "name": "Shades of Purple Light",
+  "type": "custom",
+  "Background": "#FFFFFF",
+  "Foreground": "#191830",
+  "LightBlue": "#007399",
+  "AccentBlue": "#5706A2",
+  "AccentPurple": "#8A4FD1",
+  "AccentCyan": "#00838F",
+  "AccentGreen": "#2E7D32",
+  "AccentYellow": "#BF7600",
+  "AccentRed": "#EC3A37",
+  "Comment": "#8A4FD1",
+  "Gray": "#7870AB",
+  "DiffAdded": "#1B5E20",
+  "DiffRemoved": "#C62828",
+  "roles": {
+    "primary": "#191830",
+    "secondary": "#5706A2",
+    "link": "#5706A2",
+    "accent": "#FAD000",
+    "response": "#191830"
+  }
+}

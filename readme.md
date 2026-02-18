@@ -30,7 +30,7 @@
 <br />
 
 <p align="center">
-  <strong>NEW:</strong> Diff Colors · Co-pilot Chat · Shades of Purple (Super Dark) <code>BETA</code>
+  <strong>NEW:</strong> Diff Colors · Co-pilot Chat · Shades of Purple (Super Dark) <code>BETA</code> · Shades of Purple (Light) <code>BETA</code>
 </p>
 
 <br />

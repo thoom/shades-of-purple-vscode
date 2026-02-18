@@ -40,6 +40,16 @@ All notable changes in this project's [released versions](../../releases) are do
 
 <br>
 
+<img src="https://raw.githubusercontent.com/ahmadawais/stuff/master/changelog/dark-hr.png#gh-dark-mode-only" alt="hr" />
+<img src="https://raw.githubusercontent.com/ahmadawais/stuff/master/changelog/light-hr.png#gh-light-mode-only" alt="hr" />
+<br>
+
+### RELEASE: [7.4.0](https://github.com/ahmadawais/shades-of-purple-vscode/compare/7.3.6...7.4.0)
+
+![📦 NEW:](https://img.shields.io/badge/📦-NEW-gray.svg?colorA=2DA44E&colorB=2DA44E&style=for-the-badge)
+
+- 📦 NEW: Shades of Purple (Light) theme variant <code>BETA</code>
+
 <br>
 <img src="https://raw.githubusercontent.com/ahmadawais/stuff/master/changelog/dark-hr.png#gh-dark-mode-only" alt="hr" />
 <img src="https://raw.githubusercontent.com/ahmadawais/stuff/master/changelog/light-hr.png#gh-light-mode-only" alt="hr" />
