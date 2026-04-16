@@ -1,9 +1,10 @@
 name: Shades of Purple (Light)
 accent: "#5706A2"
-background: "#F2F0FF"
+background: "#EBE7FF"
+selection: "#D6CFFF"
 foreground: "#191830"
 cursor: "#FAD000"
-details: lighter
+details: darker
 terminal_colors:
   normal:
     black: "#191830"
